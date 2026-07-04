@@ -7,18 +7,7 @@ visual documents without leaving the Kin desktop, webapp shell, or filesystem.
 
 ## Screenshot
 
-Paste a screenshot here once the app is running in Kin:
-
-<!--
-Suggested GitHub image block:
-
-<p align="center">
-  <img src="docs/screenshot.png" alt="Draw.io running inside the Kin Workspace" width="900">
-</p>
--->
-
-> Screenshot placeholder: draw.io running in a Kin window, with Kin's titlebar,
-> file menus, and a diagram open from `Home:`.
+<img width="1893" height="1021" alt="image" src="https://github.com/user-attachments/assets/7bf5cfee-c6d5-47a7-9d6f-b7312a697b54" />
 
 ## Why this belongs in Kin
 

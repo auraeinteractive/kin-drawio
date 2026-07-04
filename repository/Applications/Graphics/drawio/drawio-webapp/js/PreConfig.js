@@ -1,0 +1,9 @@
+window.DRAWIO_PUBLIC_BUILD = true;
+window.EXPORT_URL = null;
+window.PLANT_URL = null;
+window.DRAWIO_BASE_URL = window.location.origin + window.location.pathname.substring(0, window.location.pathname.lastIndexOf('/'));
+window.DRAWIO_VIEWER_URL = null;
+window.DRAWIO_LIGHTBOX_URL = null;
+window.DRAW_MATH_URL = 'math4/es5';
+window.DRAWIO_CONFIG = null;
+urlParams['sync'] = 'manual';

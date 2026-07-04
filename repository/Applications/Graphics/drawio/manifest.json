@@ -1,0 +1,19 @@
+{
+  "id": "drawio",
+  "category": "Graphics",
+  "displayName": "draw.io",
+  "version": "1.0",
+  "entry": "main.js",
+  "published": true,
+  "adminOnly": false,
+  "locales": {
+    "en-US": {
+      "displayName": "draw.io",
+      "category": "Graphics"
+    },
+    "nb-NO": {
+      "displayName": "draw.io",
+      "category": "Grafikk"
+    }
+  }
+}

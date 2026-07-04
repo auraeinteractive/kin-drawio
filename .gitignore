@@ -1,0 +1,7 @@
+dist/
+build/
+.config.ini
+.DS_Store
+*.swp
+*.swo
+*~

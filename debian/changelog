@@ -1,0 +1,10 @@
+kin-drawio (1.0.0-1) unstable; urgency=medium
+
+  * Initial release: draw.io diagramming app for Kin OS.
+  * Embeds draw.io via the JSON postMessage protocol with Kin filesystem integration.
+  * Supports .drawio, .vsdx, .vdx, .xml, .png diagram formats.
+  * Chunked uploads for files >20 MB.
+  * Drag-and-drop file opening.
+  * Export to PNG and SVG.
+
+ -- Kin <packages@os-kin.com>  Mon, 08 Jun 2026 00:00:00 +0000

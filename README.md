@@ -66,7 +66,3 @@ kin-drawio/
 ./build-app.sh
 ./make-debian.sh
 ```
-
-See [specs/README.md](specs/README.md) and
-[specs/kin-drawio-architecture.md](specs/kin-drawio-architecture.md) for the
-technical bridge, message flow, file API usage, and packaging details.
